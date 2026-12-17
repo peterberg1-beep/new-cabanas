@@ -46,7 +46,7 @@
     if (!anchor || !anchor.parentNode) return;
     var lg = lang();
     var sig = lg + '|' + JSON.stringify(events);
-    if (existing && existing.getAttribute('data-sig') === sig && existing.nextSibling === anchor) return;
+    if (existing && existing.getAttribute('data-sig') === sig && existing.parentNode === anchor.parentNode) return;
     if (existing) existing.remove();
     var sec = el('section', 'flex flex-col gap-6');
     sec.id = 'new-cabanas-events'; sec.setAttribute('aria-labelledby', 'new-cabanas-events-heading'); sec.setAttribute('data-sig', sig); sec.lang = lg;
@@ -61,10 +61,10 @@
     if (document.readyState !== 'complete' || !hydrated) return;
     var contact = document.querySelector('section[aria-labelledby="contact-new-cabanas"]');
     if (!contact) return;
+    var lg = lang();
     var old = document.getElementById('nc-business-card');
     if (old) { if (old.getAttribute('data-lang') === lg) return; old.remove(); }
-    var lg = lang();
-    var box = el('div', 'flex flex-col gap-3 border-t border-[#E7D7B0] pt-5'); box.id = 'nc-business-card';
+    var box = el('div', 'flex flex-col gap-3 border-t border-[#E7D7B0] pt-5'); box.id = 'nc-business-card'; box.setAttribute('data-lang', lg);
     box.appendChild(el('p', 'text-sm tracking-[0.16em] text-[#6F5318] uppercase', lg === 'en' ? 'Secondary contact \u2014 General Management' : 'Contact secondaire \u2014 Direction G\u00e9n\u00e9rale'));
     var img = el('img', 'block h-auto w-full max-w-md rounded-lg border border-[#E7D7B0] bg-white shadow-sm');
     img.src = '/images/peter-berg-business-card.jpg';
