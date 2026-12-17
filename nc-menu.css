@@ -1,0 +1,23 @@
+/* nc-menu.css — section selector opened by the header "Menu" button (www.new-cabanas.com) */
+#nc-menu-backdrop{position:fixed;inset:0;z-index:90;background:rgba(16,28,54,.45);opacity:0;transition:opacity .2s ease;pointer-events:none}
+#nc-menu-backdrop[data-open]{opacity:1;pointer-events:auto}
+#nc-menu{position:fixed;top:0;right:0;bottom:0;z-index:95;width:min(100%,24rem);max-width:85vw;display:flex;flex-direction:column;background:#F6F1E7;color:#14233F;border-left:1px solid #E7D7B0;box-shadow:-12px 0 32px rgba(16,28,54,.18);transform:translateX(105%);transition:transform .22s ease;visibility:hidden;outline:none}
+#nc-menu[data-open]{transform:none;visibility:visible}
+#nc-menu .nc-menu-head{display:flex;align-items:flex-start;justify-content:space-between;gap:1rem;padding:1.25rem 1rem 1rem 1.5rem;border-bottom:1px solid #E7D7B0}
+#nc-menu .nc-menu-title{margin:0;font-family:"Cormorant Garamond",Georgia,serif;font-size:1.75rem;line-height:1.1;color:#101C36}
+#nc-menu .nc-menu-sub{margin:.25rem 0 0;font-size:.875rem;color:#6F5318;letter-spacing:.04em}
+#nc-menu .nc-menu-close{flex:none;display:inline-flex;align-items:center;justify-content:center;width:2.75rem;height:2.75rem;border:1px solid transparent;border-radius:.5rem;background:transparent;color:#101C36;font-size:1.75rem;line-height:1;cursor:pointer}
+#nc-menu .nc-menu-close:hover{background:#F3EAD8}
+#nc-menu nav{flex:1;overflow-y:auto;padding:.5rem 1.5rem 1.5rem;-webkit-overflow-scrolling:touch}
+#nc-menu ul{list-style:none;margin:0;padding:0}
+#nc-menu a{display:flex;align-items:center;gap:.75rem;min-height:3.25rem;padding:.5rem 0;border-bottom:1px solid #E7D7B0;font-family:"Cormorant Garamond",Georgia,serif;font-size:1.75rem;line-height:1.15;color:#101C36;text-decoration:none}
+#nc-menu a:hover,#nc-menu a:focus-visible{color:#6F5318}
+#nc-menu a .nc-menu-num{flex:none;width:1.75rem;font-family:Outfit,system-ui,sans-serif;font-size:.75rem;letter-spacing:.12em;color:#6F5318}
+#nc-menu a[aria-current="location"]{text-decoration:underline;text-decoration-color:#6F5318;text-decoration-thickness:2px;text-underline-offset:6px}
+#nc-menu :focus-visible,#nc-menu-backdrop:focus-visible{outline:2px solid #6F5318;outline-offset:2px}
+html.nc-menu-open,html.nc-menu-open body{overflow:hidden}
+.nc-anchor{display:block;width:0;height:0;margin:0;padding:0}
+/* The existing Menu button is hidden from the md breakpoint (md:hidden); show it on desktop too so sections can be chosen there. */
+@media (min-width:768px){header button[data-slot="sheet-trigger"]{display:inline-flex!important}}
+[id="accueil"],[id="contact"],[id="evenements"],[id="presentation"],[id="jardin"],[id="equipements"],[id="chambres"],[id="cuisine"],[id="photographies"],[id="adresse"],[id="grand-palacio"]{scroll-margin-top:calc(var(--nc-header-h,0px) + 16px)}
+@media (prefers-reduced-motion:reduce){#nc-menu,#nc-menu-backdrop{transition:none}}
