@@ -38,3 +38,13 @@ html.nc-lb-open,html.nc-lb-open body{overflow:hidden}
 /* Lightbox: keep any photo (portrait included) fully inside the viewport, caption and counter visible. */
 #nc-lightbox .nc-lb-img{max-width:100%;max-height:calc(100vh - 9rem);max-height:calc(100dvh - 9rem);object-fit:contain}
 #nc-lightbox .nc-lb-stage{max-height:calc(100vh - 9rem);max-height:calc(100dvh - 9rem)}
+
+/* Burgundy & Gold framed photos (17 Dec 2026): show the whole frame and bottom ribbon — no cropping.
+   Landscape frames are 1400x1231 (1.137:1), portrait cigar frames 1400x1988 (0.704:1). */
+.nc-space-thumb{aspect-ratio:1400/1231;background:#2A0A15;border-color:#C9A24E;border-radius:.35rem}
+.nc-space-thumb img{object-fit:contain;object-position:center}
+.nc-space-thumb:hover img,.nc-space-thumb:focus-visible img{transform:none}
+.nc-space-gallery[data-nc-spaces="cigar"] .nc-space-thumb{aspect-ratio:1400/1988}
+.nc-space-gallery[data-nc-spaces="cigar"] .nc-space-thumb img{object-position:center}
+@media (min-width:640px){.nc-space-gallery[data-count="3"][data-nc-spaces="cigar"]{grid-template-columns:repeat(3,minmax(0,14rem))}}
+#nc-lightbox .nc-lb-img{border-radius:0}

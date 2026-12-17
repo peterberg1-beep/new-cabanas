@@ -22,22 +22,22 @@
   };
   var G = {
     cigar: [
-      { src: '/photos/cigar-lounge-chesterfield.jpg', w: 1066, h: 1421, fr: 'Salon Cigare Cabana \u2014 fauteuils club en cuir', en: 'Cabana Cigar Lounge \u2014 leather club armchairs' },
-      { src: '/photos/cigar-lounge-seating.jpg', w: 1066, h: 1421, fr: 'Salon Cigare Cabana \u2014 espace salon et boiseries', en: 'Cabana Cigar Lounge \u2014 lounge seating and wood panelling' },
-      { src: '/photos/cigar-lounge-bar.jpg', w: 1066, h: 1421, fr: 'Salon Cigare Cabana \u2014 bar priv\u00e9 et spiritueux', en: 'Cabana Cigar Lounge \u2014 private bar and spirits' }
+      { src: '/photos/cigar-lounge-chesterfield.jpg?v=20261217-framed', w: 1400, h: 1988, fr: 'Salon Cigare Cabana \u2014 fauteuils club en cuir', en: 'Cabana Cigar Lounge \u2014 leather club armchairs' },
+      { src: '/photos/cigar-lounge-seating.jpg?v=20261217-framed', w: 1400, h: 1988, fr: 'Salon Cigare Cabana \u2014 espace salon et boiseries', en: 'Cabana Cigar Lounge \u2014 lounge seating and wood panelling' },
+      { src: '/photos/cigar-lounge-bar.jpg?v=20261217-framed', w: 1400, h: 1988, fr: 'Salon Cigare Cabana \u2014 bar priv\u00e9 et spiritueux', en: 'Cabana Cigar Lounge \u2014 private bar and spirits' }
     ],
     garden: [
-      { src: '/photos/garden-fountain-walkway.jpg', fr: 'Le jardin \u2014 l\u2019all\u00e9e et la fontaine en marbre', en: 'The garden \u2014 the walkway and marble fountain' },
-      { src: '/photos/garden-lounge-shade.jpg', fr: 'Le jardin \u2014 salon ext\u00e9rieur \u00e0 l\u2019ombre des arbres', en: 'The garden \u2014 outdoor lounge seating in the shade of the trees' }
+      { src: '/photos/garden-fountain-walkway.jpg?v=20261217-framed', fr: 'Le jardin \u2014 l\u2019all\u00e9e et la fontaine en marbre', en: 'The garden \u2014 the walkway and marble fountain' },
+      { src: '/photos/garden-lounge-shade.jpg?v=20261217-framed', fr: 'Le jardin \u2014 salon ext\u00e9rieur \u00e0 l\u2019ombre des arbres', en: 'The garden \u2014 outdoor lounge seating in the shade of the trees' }
     ],
     cavalli: [
-      { src: '/photos/cavalli-main-lounge.jpg', fr: 'Cavalli Cabana Lounge Restaurant \u2014 le salon principal', en: 'Cavalli Cabana Lounge Restaurant \u2014 the main lounge' },
-      { src: '/photos/cavalli-seating-mirrors.jpg', fr: 'Cavalli Cabana Lounge Restaurant \u2014 banquettes et miroirs', en: 'Cavalli Cabana Lounge Restaurant \u2014 seating and mirrors' },
-      { src: '/photos/cavalli-evening-booths.jpg', fr: 'Cavalli Cabana Lounge Restaurant \u2014 le salon en soir\u00e9e', en: 'Cavalli Cabana Lounge Restaurant \u2014 the lounge in the evening' }
+      { src: '/photos/cavalli-main-lounge.jpg?v=20261217-framed', fr: 'Cavalli Cabana Lounge Restaurant \u2014 le salon principal', en: 'Cavalli Cabana Lounge Restaurant \u2014 the main lounge' },
+      { src: '/photos/cavalli-seating-mirrors.jpg?v=20261217-framed', fr: 'Cavalli Cabana Lounge Restaurant \u2014 banquettes et miroirs', en: 'Cavalli Cabana Lounge Restaurant \u2014 seating and mirrors' },
+      { src: '/photos/cavalli-evening-booths.jpg?v=20261217-framed', fr: 'Cavalli Cabana Lounge Restaurant \u2014 le salon en soir\u00e9e', en: 'Cavalli Cabana Lounge Restaurant \u2014 the lounge in the evening' }
     ],
     bar: [
-      { src: '/photos/cabana-bar-counter.jpg', fr: 'Cabana Bar \u2014 le comptoir en granit et les tabourets rouges', en: 'Cabana Bar \u2014 the granite counter and red bar stools' },
-      { src: '/photos/cabana-bar-seating.jpg', fr: 'Cabana Bar \u2014 le salon ext\u00e9rieur', en: 'Cabana Bar \u2014 the outdoor lounge seating' }
+      { src: '/photos/cabana-bar-counter.jpg?v=20261217-framed', fr: 'Cabana Bar \u2014 le comptoir en granit et les tabourets rouges', en: 'Cabana Bar \u2014 the granite counter and red bar stools' },
+      { src: '/photos/cabana-bar-seating.jpg?v=20261217-framed', fr: 'Cabana Bar \u2014 le salon ext\u00e9rieur', en: 'Cabana Bar \u2014 the outdoor lounge seating' }
     ]
   };
   var ZOOM = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M15 3h6v6"/><path d="M9 21H3v-6"/><path d="M21 3l-7 7"/><path d="M3 21l7-7"/></svg>';
